@@ -31,6 +31,10 @@ import AttendanceLogs from "./pages/attendance/AttendanceLogs";
 import ApiIntegrationPage from "./pages/ApiIntegrationPage";
 import UserRoleManagement from "./pages/UserRoleManagement";
 import RoleManagement from "./pages/RoleManagement";
+// import role from "./pages/role";
+
+
+
 
 // API & Mock Data
 import {
@@ -221,6 +225,9 @@ const App: React.FC = () => {
           <Route path="/attendance-logs" element={<AttendanceLogs />} />
           <Route path="/job-feedback" element={<JobFeedbackPage />} />
           <Route path="*" element={<Navigate to="/" />} />
+          {/* <Route path="/role" element={<role />} /> */}
+
+
         </Routes>
       </div>
     </Router>

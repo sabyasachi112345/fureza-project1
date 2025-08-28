@@ -471,10 +471,13 @@ const SideBarMenu = ({ showMenuButton = true }) => {
     {
       title: "MANAGEMENT",
       items: [
-        { label: "Jobs", icon: <Briefcase size={14} />, route: "/jobs" },
-        { label: "Technicians", icon: <Users size={14} />, route: "/technicians" },
-        { label: "Customers", icon: <Building size={14} />, route: "/customers" },
-        { label: "Job Completion/Feedback", icon: <ClipboardList size={14} />, route: "/job-feedback" },
+        { label: "Jobs", icon: <Briefcase size={18} />, route: "/jobs" },
+  { label: "Technicians", icon: <Users size={18} />, route: "/technicians" },
+  { label: "Customers", icon: <Building size={18} />, route: "/customers" },
+  { label: "User Role Management", icon: <Building size={18} />, route: "/userrolemanagement" },
+  { label: "Job Completion/Feedback", icon: <ClipboardList size={18} />, route: "/job-feedback" },
+  // { label: "Role", icon: <ClipboardList size={18} />, route: "/Role" },
+
       ],
     },
    
